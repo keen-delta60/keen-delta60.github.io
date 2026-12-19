@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>孕产模拟器_孕产模拟器攻略_模拟怀孕游戏体验</title>
+<meta name="description" content="孕产模拟器专题站，汇集孕产模拟器by请你安静些好的玩法解析、孕期阶段体验、分娩流程模拟与攻略心得，帮助玩家完整了解孕产模拟器的乐趣。">
+<meta name="keywords" content="孕产模拟器,孕产模拟器by请你安静些好,模拟怀孕游戏,孕期模拟,分娩模拟,孕产模拟器攻略">
+<link rel="canonical" href="https://www.yunchan-monizhiqi.example/">
+<meta property="og:title" content="孕产模拟器_孕产模拟器攻略_模拟怀孕游戏体验">
+<meta property="og:description" content="孕产模拟器主题内容站，玩法解析、阶段体验与攻略心得一站式了解。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "孕产模拟器",
+  "url": "https://www.yunchan-monizhiqi.example/",
+  "description": "孕产模拟器by请你安静些好的玩法解析、孕期阶段体验、分娩流程模拟与攻略心得专题站。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "孕产模拟器",
+    "logo": "https://www.yunchan-monizhiqi.example/logo.png"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#c2456e;
+  --brand-dark:#9a2f56;
+  --brand-soft:#fde8ef;
+  --accent:#2f8f83;
+  --accent-soft:#e4f5f2;
+  --ink:#22232b;
+  --ink-2:#4a4c58;
+  --muted:#7b7e8c;
+  --line:#e6e7ee;
+  --bg:#fbfbfd;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(34,35,43,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,251,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:1.05rem;height:1.05rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#ff8fb0,var(--brand));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--ink-2);
+  cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(194,69,110,.16),transparent 46%),
+    radial-gradient(circle at 12% 78%,rgba(47,143,131,.16),transparent 42%),
+    linear-gradient(160deg,#fff 0%,#fff6f9 55%,#f2fbf9 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;
+  align-items:center;padding:3.5rem 0 3.8rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.28;margin:.6rem 0 1rem;letter-spacing:-.01em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.3rem .75rem;border-radius:999px;font-weight:700;
+}
+.hero p{color:var(--ink-2);font-size:1.02rem;max-width:44rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.25rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(194,69,110,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--ink-2);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+
+/* Section base */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.4rem 0 .6rem;letter-spacing:-.01em}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.78rem;letter-spacing:.16em;color:var(--brand);font-weight:800;text-transform:uppercase}
+
+/* Cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 10px rgba(34,35,43,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f2cede}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:.2rem .6rem;border-radius:999px;margin-bottom:.5rem;
+}
+
+/* Stage list */
+.stage-wrap{
+  display:grid;grid-template-columns:.9fr 1.4fr;gap:2rem;align-items:start;
+}
+.stage-nav{display:flex;flex-direction:column;gap:.55rem}
+.stage-btn{
+  text-align:left;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.8rem 1rem;cursor:pointer;font-size:.95rem;
+  color:var(--ink-2);transition:all .2s;font-family:inherit;
+}
+.stage-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.stage-btn[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.stage-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);min-height:15rem;
+}
+.stage-panel h3{margin-top:0}
+.stage-panel ul{padding-left:1.2rem;color:var(--ink-2)}
+.stage-panel li{margin-bottom:.35rem}
+
+/* Filter */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  flex:1 1 16rem;display:flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.5rem .85rem;
+}
+.search-box input{border:0;outline:0;width:100%;font-size:.95rem;font-family:inherit;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.no-result{display:none;color:var(--muted);font-size:.95rem;padding:.8rem 0}
+
+/* Article list */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.35rem;transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#f2cede;transform:translateY(-3px)}
+.article h3{margin:.15rem 0 .5rem;font-size:1.06rem;line-height:1.5}
+.article .meta{font-size:.82rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap}
+.article .excerpt{color:var(--ink-2);font-size:.93rem;margin:.6rem 0 .8rem}
+.article-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.34rem .8rem;font-size:.84rem;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.act.fav.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* Banner / CTA */
+.cta{
+  background:linear-gradient(135deg,#2c2c3a,#3d3140);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;
+  grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:.3rem 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta p{color:#d8d5e0;margin:0}
+.cta .btn-primary{box-shadow:none}
+.cta-side{background:rgba(255,255,255,.08);border-radius:16px;padding:1.2rem}
+.cta-side ul{margin:0;padding-left:1.1rem;color:#d8d5e0;font-size:.92rem}
+.cta-side li{margin-bottom:.3rem}
+
+/* Footer */
+.site-footer{background:#1f2028;color:#c9cbd6;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#c9cbd6;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.85rem;color:#8d90a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#2c2c3a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(29,30,38,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:var(--card);border-radius:18px;padding:1.6rem;max-width:34rem;width:100%;
+  box-shadow:0 20px 48px rgba(0,0,0,.28);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:.6rem 1.2rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.modal-close:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .stage-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .nav{
+    width:100%;display:none;flex-direction:column;gap:.1rem;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .cta{padding:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="孕产模拟器首页">
+      <span class="dot" aria-hidden="true"></span>孕产模拟器
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">玩法解析</a>
+      <a href="#stages">阶段体验</a>
+      <a href="#articles">心得攻略</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于专题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">孕产模拟器 · 深度体验专题</span>
+        <h1>孕产模拟器：把十个月的孕期与分娩流程，变成一场可反复推演的体验</h1>
+        <p>孕产模拟器by请你安静些好以细腻的阶段推进和真实感十足的事件链，还原了从备孕、孕早期、孕中期到临产与分娩的完整过程。玩家需要在体力、情绪、营养与产检之间反复权衡，用一次次选择理解孕产知识的重量，也在游戏里第一次认真思考「成为母亲」意味着什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stages">查看阶段体验</a>
+          <a class="btn btn-ghost" href="#articles">阅读攻略心得</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>40 周</b><span>完整孕期时间线</span></div>
+          <div><b>6 大阶段</b><span>事件与产检节点</span></div>
+          <div><b>30+ 结局</b><span>分支选择影响</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=900&q=70" alt="孕产模拟器体验画面中孕妇轻抚腹部的温柔瞬间" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Core Experience</span>
+        <h2>孕产模拟器到底在模拟什么</h2>
+        <p>它不是单纯的养成游戏，而是把孕期生理变化、情绪波动、家庭沟通与医疗决策压缩进一条可回溯的时间线。玩家在孕产模拟器里做的每一个选择，都会在三到五周后以某种方式进行反馈。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">生理推演</span>
+          <h3>身体状态系统</h3>
+          <p>孕产模拟器用孕周驱动身体数值的变化：孕反强度、水肿程度、腰背负担、睡眠质量彼此牵连。连续熬夜会在孕中期集中爆发，而规律散步与充足水分能显著降低疲劳累积速度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">情绪与关系</span>
+          <h3>情绪与家庭沟通</h3>
+          <p>角色之间的对话选项会随时间线变化。一句敷衍的回应可能让伴侣支持度下滑，而主动表达需求反而能解锁更多协助事件。孕产模拟器把「说出来」本身设计成了重要的游戏机制。</p>
+        </article>
+        <article class="card">
+          <span class="tag">医疗决策</span>
+          <h3>产检与风险提示</h3>
+          <p>关键孕周的产检结果会以报告形式呈现，异常项需要玩家自行判断处理优先级。孕产模拟器并不提供标准答案，但会在结局回顾中列出当时被忽略的提示，让复盘更有价值。</p>
+        </article>
+        <article class="card">
+          <span class="tag">时间管理</span>
+          <h3>孕周节点与事件触发</h3>
+          <p>每周存在有限行动点，玩家必须在休息、工作、学习、社交与产检之间分配。孕产模拟器的时间压力来自真实感：错过一次产检，后续几周的信息面板都会留下空白。</p>
+        </article>
+        <article class="card">
+          <span class="tag">多线结局</span>
+          <h3>分支与结局回顾</h3>
+          <p>分娩方式、支持网络、体质状态共同决定结局走向。孕产模拟器的结局回顾页面会生成一份时间线报告，标出转折点与关键失误，让不同周目之间有明显差异。</p>
+        </article>
+        <article class="card">
+          <span class="tag">知识沉淀</span>
+          <h3>知识卡片与回顾</h3>
+          <p>每次触发医疗事件后，孕产模拟器会附上一张简明的知识卡片，解释该现象的原因与应对方式。长期游玩下来，这些卡片会累积成一份属于你自己的孕产知识手册。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stages">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2>孕产模拟器的六个阶段体验</h2>
+        <p>从备孕到产后恢复，每个阶段都有不同的重点与节奏。点击左侧阶段，查看孕产模拟器在该阶段的核心事件与操作建议。</p>
+      </div>
+      <div class="stage-wrap">
+        <div class="stage-nav" role="tablist" aria-label="孕产模拟器阶段切换">
+          <button class="stage-btn" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1" data-panel="panel-1">一、备孕准备期</button>
+          <button class="stage-btn" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2" data-panel="panel-2">二、孕早期（1–12 周）</button>
+          <button class="stage-btn" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3" data-panel="panel-3">三、孕中期（13–27 周）</button>
+          <button class="stage-btn" role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4" data-panel="panel-4">四、孕晚期（28–36 周）</button>
+          <button class="stage-btn" role="tab" aria-selected="false" aria-controls="panel-5" id="tab-5" data-panel="panel-5">五、临产与分娩</button>
+          <button class="stage-btn" role="tab" aria-selected="false" aria-controls="panel-6" id="tab-6" data-panel="panel-6">六、产后恢复期</button>
+        </div>
+        <div>
+          <div class="stage-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+            <h3>备孕准备期：先把基础数值打牢</h3>
+            <p>孕产模拟器的开局并非从怀孕当天开始，而是留出了数周的备孕窗口。这段时间的核心是把体质、作息与情绪状态调到安全区间，同时与伴侣完成几次关键对话。</p>
+            <ul>
+              <li>优先拉满作息稳定度，孕早期的孕反强度会因此下降。</li>
+              <li>提前完成孕前检查事件，能解锁后续产检的「优先通道」。</li>
+              <li>与伴侣的两次深度对话会显著提高分娩阶段的支持度。</li>
+            </ul>
+          </div>
+          <div class="stage-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+            <h3>孕早期：最容易被忽视的十二周</h3>
+            <p>孕吐、嗜睡与情绪起伏在孕产模拟器中集中出现。这一阶段行动点最容易浪费，合理做法是降低工作强度、把产检放在体力峰值时段。</p>
+            <ul>
+              <li>孕吐严重时不要硬撑高消耗行动，休整一次的收益高于连续工作。</li>
+              <li>首次产检务必完成，它决定后续风险提示的精度。</li>
+              <li>情绪数值低于阈值会触发失眠事件，影响下一周的判断准确率。</li>
+            </ul>
+          </div>
+          <div class="stage-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+            <h3>孕中期：体力回升与决策密集期</h3>
+            <p>孕产模拟器在孕中期给出了最多的支线选择：学习分娩知识、参加孕期运动、准备待产包、安排家庭分工。这是整个流程里性价比最高的一段时间。</p>
+            <ul>
+              <li>参加孕期运动课程能明显提高分娩阶段的体力储备。</li>
+              <li>待产包准备得越早，临产事件的混乱值越低。</li>
+              <li>这一阶段的家庭分工协商，会直接决定产后恢复期的支持度。</li>
+            </ul>
+          </div>
+          <div class="stage-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+            <h3>孕晚期：负担加重与预案演练</h3>
+            <p>身体负担在孕晚期快速攀升，睡眠质量成为关键指标。孕产模拟器会在此阶段加入突发状况演练，测试玩家对胎动异常、规律宫缩等提示的识别能力。</p>
+            <ul>
+              <li>每日记录胎动事件，累计记录越多，临产判断越准确。</li>
+              <li>提前确认待产医院的路线与联系方式，可减少临产混乱值。</li>
+              <li>睡眠低于阈值时，分娩阶段的初始体力会打折扣。</li>
+            </ul>
+          </div>
+          <div class="stage-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
+            <h3>临产与分娩：所有准备的集中检验</h3>
+            <p>分娩是孕产模拟器中节奏最快的段落。玩家需要在体力、呼吸节奏与医疗协助之间快速切换，此前累积的支持度与知识储备会在此刻直接转化为可选策略。</p>
+            <ul>
+              <li>呼吸节奏指令选择正确，可降低每次宫缩的体力消耗。</li>
+              <li>伴侣支持度足够时，可解锁「鼓励」选项并稳定情绪曲线。</li>
+              <li>不要跳过医疗团队的建议，它会改变分娩方式的判定倾向。</li>
+            </ul>
+          </div>
+          <div class="stage-panel" role="tabpanel" id="panel-6" aria-labelledby="tab-6" hidden>
+            <h3>产后恢复期：结局前的最后一公里</h3>
+            <p>许多玩家忽略产后阶段，但孕产模拟器的结局评分有很大比例来自这里。休息安排、营养补充与家庭支持共同决定恢复速度，也决定最终解锁哪一种结局文本。</p>
+            <ul>
+              <li>优先补足睡眠，恢复效率与后续情绪稳定直接挂钩。</li>
+              <li>产后两周内的情绪波动事件需要及时回应，别累积。</li>
+              <li>结局回顾页会展示完整的决策时间线，值得再读一遍。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guides &amp; Notes</span>
+        <h2>孕产模拟器攻略与玩家心得</h2>
+        <p>以下内容围绕孕产模拟器的机制、节奏与选择展开，可按关键词筛选，也可直接搜索标题与摘要。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索：分娩、胎动、情绪、待产包……" aria-label="搜索攻略内容">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="机制">机制</button>
+          <button class="chip" data-cat="产检">产检</button>
+          <button class="chip" data-cat="情绪">情绪</button>
+          <button class="chip" data-cat="分娩">分娩</button>
+        </div>
+      </div>
+      <div class="grid grid-2" id="articleList">
+
+        <article class="article" data-cat="机制" data-text="孕产模拟器 行动点 时间 分配 周 节奏 规划">
+          <h3>行动点分配：孕产模拟器里最容易被低估的一步</h3>
+          <div class="meta"><span>机制解析</span><span>2026-11-28</span></div>
+          <p class="excerpt">孕产模拟器每周只有有限行动点，把高消耗行动堆在孕早期会让整条时间线都处于低体力状态。本篇给出一个可复用的分配模板，并解释为什么「休息」在多数周目里都是最高收益选项。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="42">👍 有用 <span>42</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-target="a1">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="产检" data-text="产检 报告 异常 孕周 风险 提示 孕产模拟器 孕中期">
+          <h3>产检报告怎么读：异常提示的优先级判断</h3>
+          <div class="meta"><span>产检要点</span><span>2026-11-22</span></div>
+          <p class="excerpt">孕产模拟器的产检报告不会直接给出结论，需要玩家自行判断处理顺序。文章按「必须立刻处理」「观测量周」「可延后确认」三档拆解了常见异常项，减少反复读档的心理成本。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="37">👍 有用 <span>37</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-target="a2">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="情绪" data-text="情绪 数值 伴侣 支持 沟通 对话 孕产模拟器 失眠">
+          <h3>情绪曲线管理：别让低级选择拖垮孕中期</h3>
+          <div class="meta"><span>情绪管理</span><span>2026-11-17</span></div>
+          <p class="excerpt">孕产模拟器的情绪数值不是装饰项。低于阈值会触发失眠与判断失准，连带影响产检信息解读。本文整理了三类对话选项的实际效果，以及如何用最小代价换回支持度。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="29">👍 有用 <span>29</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-target="a3">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="分娩" data-text="分娩 呼吸 宫缩 体力 待产包 临产 孕产模拟器">
+          <h3>临产段落实操：呼吸节奏与体力分配的配合</h3>
+          <div class="meta"><span>分娩攻略</span><span>2026-11-09</span></div>
+          <p class="excerpt">分娩段落的容错率很低，但并非无解。本文结合多个周目的实测，说明呼吸指令与体力储备的配合节奏，以及待产包完整度对临产混乱值的影响幅度。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="51">👍 有用 <span>51</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-target="a4">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="机制" data-text="结局 回顾 分支 时间线 周目 孕产模拟器 评分">
+          <h3>命运分岔点：哪些选择真正影响最终结局</h3>
+          <div class="meta"><span>机制解析</span><span>2026-10-30</span></div>
+          <p class="excerpt">通关几次之后会发现，孕产模拟器真正影响结局的选择集中在少数几个节点上。文章把结局回顾页的时间线报告拆开来看，指出三个高权重决策点与若干可放心取舍的支线。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="33">👍 有用 <span>33</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-target="a5">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="产检" data-text="孕晚期 胎动 记录 宫缩 判断 孕产模拟器 产检">
+          <h3>孕晚期的两个小习惯，能显著降低临产失误</h3>
+          <div class="meta"><span>产检要点</span><span>2026-10-21</span></div>
+          <p class="excerpt">每日胎动记录与医院路线确认，是孕产模拟器孕晚期成本最低、回报最高的两个动作。本文解释了它们如何影响宫缩判断准确度，以及为什么值得在孕中期就提前准备。</p>
+          <div class="article-actions">
+            <button class="act like" data-count="26">👍 有用 <span>26</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-target="a6">🔗 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有匹配的内容，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于孕产模拟器的常见问题</h2>
+        <p>以下是玩家在接触孕产模拟器by请你安静些好时最常提出的问题，点击即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">孕产模拟器需要多少时间才能通关一次？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">完整走完四十周时间线通常需要数小时，具体取决于玩家在每周事件上的停留时长。初次体验建议完整阅读知识卡片，二周目之后可以加快节奏，专攻不同结局分支。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">孕产模拟器里的数值失败会直接结束吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">不会。数值低谷更多体现为连锁反应，例如体力不足导致判断失准、情绪低迷触发失眠事件。孕产模拟器把惩罚设计成持续影响而非单次判定，因此仍有机会通过休整与沟通把状态拉回来。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么我的结局和别人的不一样？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">孕产模拟器的结局由分娩方式、体质状态、家庭支持度与产后恢复共同决定。即便是同一套操作，在不同周目里也会因随机事件的触发顺序不同而走向不同结局，这正是分支设计的核心乐趣。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">知识卡片和产检提示有什么作用？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">它们是孕产模拟器为玩家准备的复习材料。长期游玩后，卡片会累积成一份个人化的孕产知识手册，既能帮助更快读懂后续事件，也能在结局回顾时解释当时决策的依据。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新手第一次玩应该优先做什么？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">建议优先完成备孕期的孕前检查与伴侣对话，随后在孕早期控制工作强度、保证产检不漏。把这两件事做好，孕中期和妊娠晚期的操作空间会明显变宽。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:#ffa7c2">About</span>
+          <h2>关于「孕产模拟器」体验专题</h2>
+          <p>本站围绕孕产模拟器by请你安静些好持续整理机制解析、阶段体验与玩家心得，内容均为体验向的讨论与复盘，不替代任何医疗建议。我们关注的是：当一场模拟足够细腻时，它如何让玩家更平静地理解孕产这件事。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="shareBtn" type="button">分享本页</button>
+            <a class="btn btn-ghost" href="#top">回到顶部</a>
+          </div>
+        </div>
+        <aside class="cta-side">
+          <ul>
+            <li>每日更新机制要点与玩家复盘</li>
+            <li>覆盖孕早、孕中、孕晚、分娩与产后</li>
+            <li>内容标注日期，便于对照版本变化</li>
+            <li>所有攻略均来自实测与经验整理</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>孕产模拟器</h3>
+        <p style="font-size:.92rem;color:#a8aabb;margin-top:.6rem">孕产模拟器by请你安静些好体验专题站，聚焦孕期阶段模拟、分娩流程推演与攻略心得分享，帮助玩家在反复体验中读懂每一个选择带来的连锁变化。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">玩法解析</a></li>
+          <li><a href="#stages">阶段体验</a></li>
+          <li><a href="#articles">心得攻略</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#articles">孕产模拟器行动点规划</a></li>
+          <li><a href="#articles">产检报告优先级判断</a></li>
+          <li><a href="#articles">情绪数值管理技巧</a></li>
+          <li><a href="#articles">临产呼吸与体力配合</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 孕产模拟器体验专题 · 页面更新于 2026-12-03</span>
+      <span>内容仅供体验讨论，不构成医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">分享本页</h3>
+    <p id="modalText">你可以把本页链接分享给同样在体验孕产模拟器的朋友，或直接复制地址保存到自己的笔记里。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 2. 阶段切换 Tab */
+  var stageBtns = Array.prototype.slice.call(document.querySelectorAll('.stage-btn'));
+  stageBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      stageBtns.forEach(function(b){
+        b.setAttribute('aria-selected','false');
+        var p = document.getElementById(b.dataset.panel);
+        if(p) p.hidden = true;
+      });
+      btn.setAttribute('aria-selected','true');
+      var panel = document.getElementById(btn.dataset.panel);
+      if(panel) panel.hidden = false;
+    });
+  });
+
+  /* 3. 标签筛选 + 搜索过滤 */
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(art){
+      var catOk = (currentCat === 'all') || (art.dataset.cat === currentCat);
+      var text = (art.dataset.text + ' ' + art.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      art.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 4. 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent = n - 1;
+      }else{
+        btn.classList.add('on');
+        span.textContent = n + 1;
+        showToast('已标记为有用');
+      }
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      var id = btn.dataset.target;
+      var url = window.location.origin + window.location.pathname + '#articles';
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 5. FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 分享弹窗 */
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalText.textContent = '分享「孕产模拟器」体验专题：' + window.location.href + ' ，适合发给同样在体验孕产模拟器的朋友一起讨论。';
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 8. 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === id); });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
